@@ -121,13 +121,13 @@ final class BrowserViewController: UIViewController {
     }()
 
     private lazy var splashView: SplashView = {
-        let view = SplashView()
+        let view = SplashView(frame: .zero)
         view.translatesAutoresizingMaskIntoConstraints = false
         return view
     }()
 
     private lazy var errorView: ErrorView = {
-        let view = ErrorView()
+        let view = ErrorView(frame: .zero)
         view.translatesAutoresizingMaskIntoConstraints = false
         view.isHidden = true
         view.retryButton.addTarget(self, action: #selector(retryLoad), for: .touchUpInside)

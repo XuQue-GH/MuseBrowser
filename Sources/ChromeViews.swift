@@ -7,8 +7,8 @@ final class SplashView: UIView {
     private let titleLabel = UILabel()
     private let spinner = UIActivityIndicatorView(style: .medium)
 
-    init() {
-        super.init(frame: .zero)
+    override init(frame: CGRect) {
+        super.init(frame: frame)
         backgroundColor = UIColor(named: "LaunchBackground") ?? .systemBackground
 
         logoView.image = UIImage(named: "Logo")
@@ -58,8 +58,8 @@ final class ErrorView: UIView {
     private let messageLabel = UILabel()
     let retryButton = UIButton(type: .system)
 
-    init() {
-        super.init(frame: .zero)
+    override init(frame: CGRect) {
+        super.init(frame: frame)
         backgroundColor = .systemBackground
 
         let config = UIImage.SymbolConfiguration(pointSize: 40, weight: .regular)
