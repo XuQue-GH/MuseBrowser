@@ -3,7 +3,7 @@ name: Build MuseBrowser IPA
 on:
   workflow_dispatch:
   push:
-    branches: [main]
+    branches: [main, muse-build]
 
 jobs:
   build:
